@@ -1,0 +1,8 @@
+/build/
+__pycache__/
+*.pyc
+*.raw
+*.qcow2
+/.vscode/*
+!/.vscode/settings.json
+!/.vscode/extensions.json
